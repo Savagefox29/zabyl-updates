@@ -1,7 +1,7 @@
 {
- "version": "1.6",
+ "version": "1.6.1",
  "base": "1.3.1",
- "file": "zabyl-1.6.pck",
- "sha256": "66bab81c5b1e82bb1d9f187a495a043f751b00a7b04c9f327b52917262925436",
- "size": 81402060
+ "file": "zabyl-1.6.1.pck",
+ "sha256": "35209f9831cbf09bf1758134dbdb068711cc07e1f6223a333367a380a1384d06",
+ "size": 84846880
 }
