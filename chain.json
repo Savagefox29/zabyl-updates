@@ -1,1 +1,11 @@
-{"steps":[]}
+{
+ "steps": [
+  {
+   "version": "1.6.3",
+   "after": "1.6.2",
+   "file": "zabyl-1.6.3.pck",
+   "sha256": "1f168edf7f4fafdc9ef0e2749574465cc49d477778230daaa31c7f50047e9cbe",
+   "size": 808528
+  }
+ ]
+}
