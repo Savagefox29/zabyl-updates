@@ -6,6 +6,13 @@
    "file": "zabyl-1.6.3.pck",
    "sha256": "1f168edf7f4fafdc9ef0e2749574465cc49d477778230daaa31c7f50047e9cbe",
    "size": 808528
+  },
+  {
+   "version": "1.7",
+   "after": "1.6.3",
+   "file": "zabyl-1.7.pck",
+   "sha256": "dab74cceda630aa5c806f103d69a149dc6683bb6560c9364463b2c0eb3dc7079",
+   "size": 18358444
   }
  ]
 }
